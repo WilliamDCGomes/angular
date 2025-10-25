@@ -1,0 +1,22 @@
+<div class="container">
+    <div class="form-box">
+        <form #frm="ngForm" (submit)="calcularResultado()">
+            <h2>Calculadora</h2>
+            <label for="numero1">Número 1</label>
+            <input type="number" name="numero1" id="number1" [(ngModel)]="numero1"/>
+            
+            <label for="numero2">Número 2</label>
+            <input type="number" name="numero2" id="number2" [(ngModel)]="numero2"/>
+
+            <button type="submit">Somar</button>
+        </form>
+
+        @if (resultado) {
+            <div class="result-display">
+                <p>
+                    Resultado: <span id="result"> {{resultado}} </span>
+                </p>
+            </div>
+        }
+    </div>
+</div>
